@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0a0e14;
+  color: #e9e4d8;
+}
+
+/* scroll horizontal táctil suave para mobile, sin scrollbar visible */
+.scroll-x-touch {
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.scroll-x-touch::-webkit-scrollbar {
+  display: none;
+}
+
+/* borde bisel Hextech reutilizable */
+.hex-border {
+  border: 1px solid #232e42;
+  background: linear-gradient(180deg, #141c2b 0%, #0f1620 100%);
+}
+
+.hex-border:focus-visible,
+.hex-focus:focus-visible {
+  outline: 2px solid #0ac8b9;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
